@@ -1,12 +1,18 @@
-
 <% layout('./layout/page.ejs') %>
 
-<% if (user) { %>
-  <h1>Привет, <%= user.username %>!</h1>
-<% } else { %>
-  <h1>Привет, незалогиненный пользователь!</h1>
-  <p>Войдите на сайт, чтобы продолжить.</p>
-<% } %>
+<div class="welcome">
+    <% if (user) { %>
+        <h1>Привет, <%= user.username %>!</h1>
+
+        <form action="/logout" method="POST">
+            <button type="submit" class="btn btn-primary">Выйти</button>
+        </form>
+
+    <% } else { %>
+        <h1>Привет, незалогиненный пользователь!</h1>
+        <a href="/logreg" class="btn btn-primary">Войти</a>
+    <% } %>
+</div>
 
 
 

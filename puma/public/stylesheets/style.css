@@ -1,8 +1,194 @@
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+
+/* ОСНОВНЫЕ НАСТРОЙКИ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-a {
-  color: #00B7FF;
+body {
+    background-color: #101b16 !important;
+    color: #f4f1e8 !important;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* НАВИГАЦИЯ */
+.navbar {
+    background-color: #1b3025 !important;
+    padding: 18px 5%;
+    border-bottom: 2px solid #718b59;
+}
+
+.navbar-brand {
+    color: #c4d69a !important;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 30px;
+}
+
+.navbar .nav-link {
+    color: #e8eee2 !important;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 14px !important;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #c4d69a !important;
+    background-color: #304b38;
+    border-radius: 8px;
+}
+
+.navbar-toggler {
+    border: 1px solid #c4d69a !important;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* ЗАГОЛОВКИ */
+h1 {
+    color: #f4f1e8 !important;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 30px 5% 15px;
+}
+
+h2, h3, h4 {
+    color: #dce8cf !important;
+    margin: 20px 5%;
+}
+
+/* ТЕКСТ */
+p {
+    color: #c4cec3 !important;
+    font-size: 17px;
+    margin: 12px 5%;
+}
+
+/* ФОТОГРАФИИ */
+body > img {
+    display: block;
+    width: 90%;
+    max-height: 550px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 25px auto;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* КНОПКИ */
+.btn-primary {
+    background-color: #a4bd78 !important;
+    border: 1px solid #a4bd78 !important;
+    color: #142219 !important;
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #c4d69a !important;
+    border-color: #c4d69a !important;
+    transform: translateY(-2px);
+}
+
+/* ФОРМЫ */
+.form-control {
+    background-color: #1b3025 !important;
+    color: #ffffff !important;
+    border: 1px solid #526b50 !important;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #aab9a5;
+}
+
+.form-control:focus {
+    border-color: #c4d69a !important;
+    box-shadow: 0 0 0 3px rgba(196, 214, 154, 0.2) !important;
+}
+
+label {
+    color: #e8eee2 !important;
+}
+
+/* КАРТОЧКИ */
+.card {
+    background-color: #1b3025 !important;
+    color: #f4f1e8 !important;
+    border: 1px solid #354d3b !important;
+    border-radius: 14px;
+}
+
+/* СООБЩЕНИЯ */
+.alert-danger {
+    margin: 20px 5%;
+    border-radius: 8px;
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    body > img {
+        width: 92%;
+    }
+
+    .navbar {
+        padding: 12px 4%;
+    }
+}
+.welcome {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.welcome h1 {
+    margin: 0;
+}
+
+.welcome .btn {
+    min-width: 130px;
+}
+.auth-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 0 auto;
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-container h1 {
+    text-align: center;
+    margin: 0 0 30px;
+}
+
+.auth-container form {
+    background-color: #1b3025;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #354d3b;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+}
+
+.auth-container .btn {
+    width: 100%;
+    margin-top: 10px;
 }
