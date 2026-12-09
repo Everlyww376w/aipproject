@@ -37,4 +37,9 @@ userSchema.methods.encryptPassword = function(password) {
         .digest('hex');
 };
 
+userSchema.methods.checkPassword = function(password) {
+    return this.encryptPassword(password) === this.hashedPassword;
+};
+
 module.exports.User = mongoose.model("User", userSchema);
+
