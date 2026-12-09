@@ -11,7 +11,7 @@ mongoose.connect('mongodb://localhost/puma');
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 var pumasRouter = require('./routes/pumas');
-
+var MongoStore = require('connect-mongo').default;
 var app = express();
 
 // view engine setup
@@ -25,11 +25,14 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(session({
-    secret: "PumaProject",
-    cookie: { maxAge: 60 * 1000 },
-    proxy: true,
-    resave: true,
-    saveUninitialized: true
+  secret: "PumaProject",
+  cookie: { maxAge: 60 * 1000 },
+  proxy: true,
+  resave: true,
+  saveUninitialized: true,
+  store: MongoStore.create({
+    mongoUrl: 'mongodb://localhost/puma'
+  })
 }));
 
 app.use('/', indexRouter);
